@@ -9,7 +9,7 @@
 BACKEND.   
 There should be one script/function that stores the route collectors in the DBs first; that script/function might be at the beginning of the scripts in the folder step2 or in step2. 
 
-1. start downloading the RIRs and Routeviews data from the years 2000s to now and in parallel from now on (these are 2 scripts per type of route collector i.e. 4 scripts in total likely in the folder step2) -- 
+3. start downloading the RIRs and Routeviews data from the years 2000s to now and in parallel from now on (these are 2 scripts per type of route collector i.e. 4 scripts in total likely in the folder step2) -- 
 - headsup: you might need to install some packages and I guess you know them since you play with those scripts. 
 
 ### Route collectors previously considered: 
@@ -17,4 +17,5 @@ The list of RVs and PCH collectors selected as of 2017 is available in  Table 1 
 
 
 FRONTEND.
-You need to download folder corresponding to the front end VM and send put it in the /var/www as explained above. I will then suggest that you help with the data download while Taveesh can focus on the configs for the computation scripts.
+
+3. You need to download folder corresponding to the front end VM and send put it in the /var/www as explained above. I will then suggest that you help with the data download while Taveesh can focus on the configs for the computation scripts.
