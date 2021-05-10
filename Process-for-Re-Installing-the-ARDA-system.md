@@ -10,8 +10,7 @@
    
 There should be one script/function that stores the route collectors in the DBs first; that script/function might be at the beginning of the scripts in the folder step2 or in step2. 
 
-3. start downloading the RIRs and Routeviews data from the years 2000s to now and in parallel from now on (these are 2 scripts per type of route collector i.e. 4 scripts in total likely in the folder step2) -- 
-- headsup: you might need to install some packages and I guess you know them since you play with those scripts. 
+3. Launch a) the download of RIRs and Routeviews data from the years 2000s to now and b) in parallel from May 2021 onwards: these correspond to 2 scripts per type of route collector i.e. 4 scripts in total available in the folder step2. Note, you might need to install some packages to make those scripts work. 
 
 #### Route collectors previously considered: 
 The list of RVs and PCH collectors selected as of 2017 is available in  Table 1 of [1]. There will likely be new collectors to add to the list i.e. new PCH or RV collectors that were deployed from 2017 up to now. For RVs, you however need to make sure that peers do not share all their routing tables like at JINX RVs does; they should only share the local routes of their peers. As for PCH route-collectors, you can add all the new ones.
